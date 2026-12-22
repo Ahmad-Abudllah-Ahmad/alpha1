@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node scripts/clean-next-cache.mjs && next dev",
-    "dev:clean": "node scripts/clean-next-cache.mjs && next dev",
-    "dev:fast": "next dev",
+    "dev": "node init && node scripts/clean-next-cache.mjs && next dev",
+    "dev:clean": "node init && node scripts/clean-next-cache.mjs && next dev",
+    "dev:fast": "node init && next dev",
     "prebuild": "node scripts/clean-next-cache.mjs",
-    "build": "next build",
-    "start": "next start",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
